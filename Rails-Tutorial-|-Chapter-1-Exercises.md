@@ -61,9 +61,9 @@ end
 ### 1.5.4 Heroku Commands
 1. **Run heroku help to see a list of Heroku commands. What is the command to display logs for an app?**
 ```
-heroku help
+$ heroku help
 
-Help topics, type heroku help TOPIC for more details:
+>> Help topics, type heroku help TOPIC for more details:
 
  2fa
  access          manage user access to apps
@@ -106,13 +106,13 @@ Help topics, type heroku help TOPIC for more details:
  webhooks        setup HTTP notifications of app activity
 ```
 
-The commando to show Heroku logs is `heroku logs`
+The command to show Heroku logs is `heroku logs`
 
 2. **Use the command identified in the previous exercise to inspect the activity on your application. What was the most recent event? (This command is often useful when debugging production apps.)**
 ```
-heroku logs
+$ heroku logs
 
-2018-03-07T15:37:57.841522+00:00 heroku[router]: - at=info method=GET path="/favicon.ico" host=vast-caverns-64426.herokuapp.com request_id=082e9dc9-4983-4e02-9a9b-6290c99f6e73 fwd="191.179.227.94" dyno=web.1 connect=1ms service=2ms status=200 bytes=143 protocol=https
+>> 2018-03-07T15:37:57.841522+00:00 heroku[router]: - at=info method=GET path="/favicon.ico" host=vast-caverns-64426.herokuapp.com request_id=082e9dc9-4983-4e02-9a9b-6290c99f6e73 fwd="191.179.227.94" dyno=web.1 connect=1ms service=2ms status=200 bytes=143 protocol=https
 ```
 
 
